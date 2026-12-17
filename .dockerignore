@@ -1,0 +1,27 @@
+# Local environments and VCS
+.venv/
+venv/
+.git/
+.gitignore
+.vscode/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw/private or large data should be mounted at runtime
+data/raw/
+data/external/
+
+# Generated outputs
+artifacts/models/*
+artifacts/metrics/*
+artifacts/figures/*
+artifacts/reports/*
+!artifacts/models/.gitkeep
+!artifacts/metrics/.gitkeep
+!artifacts/figures/.gitkeep
+!artifacts/reports/.gitkeep
+
+# Notebook checkpoints
+.ipynb_checkpoints/

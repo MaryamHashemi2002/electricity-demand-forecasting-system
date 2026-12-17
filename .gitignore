@@ -1,43 +1,40 @@
-
 # Python
 __pycache__/
 *.py[cod]
-.venv/
-venv/
+*.pyo
+*.pyd
+.Python
 .pytest_cache/
 .ruff_cache/
-
-# Environment variables
-.env
-!.env.example
-
-# Datasets
-data/raw/*
-!data/raw/.gitkeep
-
-data/processed/*
-!data/processed/.gitkeep
-
-data/external/*
-!data/external/.gitkeep
-
-# Model artifacts
-artifacts/models/*
-artifacts/metrics/*
-artifacts/figures/*
-artifacts/reports/*
-!artifacts/**/.gitkeep
-
-# MLflow
-mlruns/
-
-# Jupyter
 .ipynb_checkpoints/
 
-# IDE
+# Virtual environments and local settings
+.venv/
+venv/
+.env
+.env.*
+!.env.example
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Data: keep directory structure, do not commit raw datasets
+data/raw/*
+!data/raw/.gitkeep
+data/external/*
+!data/external/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated artifacts: keep folders, not every generated output
+artifacts/models/*
+!artifacts/models/.gitkeep
+artifacts/metrics/*
+!artifacts/metrics/.gitkeep
+artifacts/figures/*
+!artifacts/figures/.gitkeep
+artifacts/reports/*
+!artifacts/reports/.gitkeep
+
+# Logs
+*.log
+mlruns/

@@ -1,0 +1,12 @@
+services:
+  demand-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: electricity-demand-pipeline
+    volumes:
+      - ./data/raw:/app/data/raw:ro
+      - ./data/processed:/app/data/processed
+      - ./artifacts:/app/artifacts
+    environment:
+      PYTHONUNBUFFERED: "1"
